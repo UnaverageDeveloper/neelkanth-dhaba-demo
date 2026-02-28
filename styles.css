@@ -1,0 +1,72 @@
+:root {
+    --primary: #F28C28;
+    --accent: #D4AF37;
+    --dark: #3D2B1F;
+    --light: #FDFBF7;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+}
+
+h1, h2, h3, .font-serif {
+    font-family: 'Playfair Display', serif;
+}
+
+.reveal-up {
+    opacity: 0;
+    transform: translateY(30px);
+}
+
+#navbar.scrolled {
+    background-color: var(--dark);
+    padding: 0.75rem 3rem;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+@keyframes marquee {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-100%); }
+}
+
+.animate-marquee {
+    display: flex;
+    animation: marquee 40s linear infinite;
+    width: max-content;
+}
+
+.animate-marquee:hover {
+    animation-play-state: paused;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--light);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--dark);
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--primary);
+}
+
+/* Menu Transitions */
+#menu-items-container {
+    transition: all 0.3s ease-in-out;
+}
+
+.menu-tab.active {
+    box-shadow: 0 4px 15px rgba(242, 140, 40, 0.4);
+}
+
+/* Glassmorphism for mobile navigation */
+.mobile-nav-blur {
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+}

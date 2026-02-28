@@ -1,0 +1,40 @@
+{
+  "signatureDishes": [
+    {
+      "name": "Tandoori Paratha",
+      "description": "Crispy, flaky layers from the clay oven, served with a giant dollop of fresh white butter.",
+      "image": "https://r2-bucket.flowith.net/f/cff412af2b619fc7/tandoori_paratha_butter_steam_index_0%404096x2286.jpeg"
+    },
+    {
+      "name": "Legendary Dal Makhani",
+      "description": "Slow-cooked for 12 hours on low charcoal flame to achieve that iconic creamy texture.",
+      "image": "https://r2-bucket.flowith.net/f/aa97944cff80b179/luxury_indian_cuisine_plating_index_1%404096x2286.jpeg"
+    },
+    {
+      "name": "Amritsari Chole",
+      "description": "Tangy and spicy pindi chole inspired by the heritage kitchens of Punjab.",
+      "image": "https://r2-bucket.flowith.net/f/4ef4915993c79970/amritsari_chole_chana_masala_food_photography_index_2%401344x768.jpeg"
+    },
+    {
+      "name": "Royal Veg Thali",
+      "description": "A complete culinary journey featuring seasonal subzis, dal, raita, and hot butter rotis.",
+      "image": "https://r2-bucket.flowith.net/f/f35f9262a1d71ac2/north_indian_veg_thali_cinematic_index_0%401344x768.jpeg"
+    },
+    {
+      "name": "Paneer Tikka Masala",
+      "description": "Succulent cubes of house-made cottage cheese in a rich, buttery tomato gravy.",
+      "image": "https://r2-bucket.flowith.net/f/aa97944cff80b179/luxury_indian_cuisine_plating_index_1%404096x2286.jpeg"
+    },
+    {
+      "name": "Masala Chai & Pakoda",
+      "description": "The perfect highway snack: crispy vegetable fritters with steaming ginger tea.",
+      "image": "https://r2-bucket.flowith.net/f/10a9311c30f02a65/vegetable_pakoda_masala_chai_dhaba_index_1%401344x768.jpeg"
+    }
+  ],
+  "amenities": [
+    { "icon": "parking", "title": "Large Parking", "desc": "Space for 100+ vehicles" },
+    { "icon": "battery", "title": "EV Stations", "desc": "Fast charging available" },
+    { "icon": "wind", "title": "AC Dining", "desc": "Luxury indoor comfort" },
+    { "icon": "shield", "title": "Hygiene First", "desc": "Sanitized washrooms" }
+  ]
+}

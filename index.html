@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neelkanth Dhaba | Best Highway Restaurant in Sonipat | Premium Punjabi Dining</title>
+    <meta name="description" content="Experience the finest Punjabi food in Sonipat at Neelkanth Dhaba. Premium 8 AM - 2 AM dining on NH-44 with spacious seating, EV charging, and authentic flavors. Perfect family stop near Murthal.">
+    <meta name="keywords" content="best dhaba in Sonipat, highway restaurant Sonipat, family dhaba near Murthal, Punjabi food Sonipat, Neelkanth Dhaba, EV charging Sonipat">
+    
+    <!-- CDNs -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Local Business Schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Restaurant",
+      "name": "Neelkanth Dhaba",
+      "image": [
+        "https://content.jdmagicbox.com/comp/sonepat/d8/9999px130.x130.181124173416.d5d8/catalogue/neelkanth-dhaba-sonepat-0v0rsrbr9f.jpg",
+        "https://r2-bucket.flowith.net/f/cff412af2b619fc7/tandoori_paratha_butter_steam_index_0%404096x2286.jpeg"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Sector 8, Kumashpur",
+        "addressLocality": "Sonipat",\n        "addressRegion": "Haryana",
+        "postalCode": "131021",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 28.9856,
+        "longitude": 77.0694
+      },
+      "url": "https://neelkanthdhaba.com",
+      "telephone": "+919999999999",
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+        "opens": "08:00",
+        "closes": "02:00"
+      },
+      "menu": "https://neelkanthdhaba.com/menu",
+      "priceRange": "₹1-₹600",
+      "servesCuisine": "Punjabi, North Indian",
+      "amenityFeature": [
+        {"@type": "LocationFeatureSpecification", "name": "EV Charging", "value": true},
+        {"@type": "LocationFeatureSpecification", "name": "Free Parking", "value": true},
+        {"@type": "LocationFeatureSpecification", "name": "AC Dining", "value": true}
+      ]
+    }
+    </script>
+</head>
+<body class="bg-[#FDFBF7] text-[#2C1E14] overflow-x-hidden">
+
+    <!-- Sticky Navigation -->
+    <nav id="navbar" class="fixed top-0 w-full z-50 transition-all duration-300 py-4 px-6 md:px-12 flex justify-between items-center">
+        <div class="flex items-center gap-2">
+            <span class="text-2xl md:text-3xl font-serif font-bold text-[#F28C28] tracking-tight">NEELKANTH <span class="text-[#D4AF37]">DHABA</span></span>
+        </div>
+        <div class="hidden lg:flex items-center gap-8 font-sans text-sm uppercase tracking-widest font-semibold text-white">
+            <a href="#about" class="hover:text-[#D4AF37] transition-colors">Heritage</a>
+            <a href="#menu" class="hover:text-[#D4AF37] transition-colors">Menu</a>
+            <a href="#features" class="hover:text-[#D4AF37] transition-colors">Amenities</a>
+            <a href="#reviews" class="hover:text-[#D4AF37] transition-colors">Reviews</a>
+            <a href="#gallery" class="hover:text-[#D4AF37] transition-colors">Gallery</a>
+        </div>
+        <a href="tel:+919999999999" class="bg-[#F28C28] text-white px-6 py-2 rounded-sm text-sm font-bold hover:bg-[#3D2B1F] transition-all flex items-center gap-2 shadow-lg">
+            <i data-lucide="phone-call" class="w-4 h-4"></i> <span class="hidden sm:inline">CALL NOW</span>
+        </a>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative h-screen w-full flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://r2-bucket.flowith.net/f/cff412af2b619fc7/tandoori_paratha_butter_steam_index_0%404096x2286.jpeg" alt="Tandoori Paratha" class="w-full h-full object-cover brightness-[0.4] parallax-bg">
+        </div>
+        <div class="relative z-10 text-center text-white px-4 max-w-5xl">
+            <p class="uppercase tracking-[0.3em] text-[#D4AF37] mb-4 font-semibold reveal-up">The Crown Jewel of NH-44</p>
+            <h1 class="text-5xl md:text-8xl font-serif mb-6 leading-tight reveal-up">A Grand Highway Dining Experience</h1>
+            <p class="text-lg md:text-2xl font-light mb-10 text-gray-200 max-w-2xl mx-auto reveal-up">Authentic North Indian Taste. Premium Ambience. <span class="text-[#D4AF37] italic font-semibold border-b border-[#D4AF37]/30">Open 8 AM – 2 AM Daily.</span></p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center items-center reveal-up">
+                <a href="https://maps.app.goo.gl/mJcfAo9yVzPxjvg56" target="_blank" rel="noopener noreferrer" class="w-full md:w-auto bg-[#D4AF37] text-[#3D2B1F] px-8 py-4 font-bold rounded-sm flex items-center justify-center gap-2 hover:bg-white transition-all shadow-xl">
+                    <i data-lucide="map-pin"></i> GET DIRECTIONS
+                </a>
+                <a href="#menu" class="w-full md:w-auto border border-white/50 bg-white/10 backdrop-blur-md text-white px-8 py-4 font-bold rounded-sm hover:bg-white/20 transition-all flex items-center justify-center gap-2">
+                    <i data-lucide="utensils"></i> EXPLORE MENU
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section / Our Legacy -->
+    <section id="about" class="py-24 px-6 md:px-12 bg-[#FDFBF7]">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-16 items-center">
+            <div class="relative group overflow-hidden rounded-lg shadow-2xl">
+                <!-- Real exterior image of Neelkanth Dhaba -->
+                <div class="absolute inset-0 bg-[#3D2B1F]/10 mix-blend-multiply z-10 pointer-events-none transition-opacity group-hover:opacity-0"></div>
+                <img src="https://content.jdmagicbox.com/comp/sonepat/d8/9999px130.x130.181124173416.d5d8/catalogue/neelkanth-dhaba-sonepat-0v0rsrbr9f.jpg" alt="Neelkanth Dhaba Exterior" class="w-full h-[500px] object-cover rounded-lg group-hover:scale-105 transition-transform duration-700 sepia-[0.15] contrast-[1.05]">
+                <div class="absolute bottom-6 left-6 bg-white/95 p-6 backdrop-blur shadow-2xl border-l-4 border-[#D4AF37] z-20">
+                    <p class="text-[#3D2B1F] font-bold text-xl mb-1">Modern Luxury Meets Tradition</p>
+                    <p class="text-xs uppercase tracking-widest text-[#F28C28]">NH-44 Landmark Since Inception</p>
+                </div>
+            </div>
+            <div class="space-y-6">
+                <span class="text-[#D4AF37] font-bold tracking-widest uppercase text-sm">Our Legacy</span>
+                <h2 class="text-4xl md:text-5xl font-serif text-[#3D2B1F] leading-tight">A Culinary Pilgrimage on the Highway</h2>
+                <p class="text-lg text-gray-700 leading-relaxed">
+                    Located in Sector 8, Sonipat, Neelkanth Dhaba stands as a premier destination for travelers seeking authenticity and comfort. We blend the rustic soul of a traditional dhaba with the sophisticated amenities of a modern highway lounge.
+                </p>
+                <div class="grid grid-cols-2 gap-6 pt-6">
+                    <div class="flex items-center gap-3 p-4 bg-white shadow-sm border border-gray-100 rounded">
+                        <i data-lucide="users" class="text-[#F28C28]"></i>
+                        <span class="font-semibold text-sm">Family Halls</span>
+                    </div>
+                    <div class="flex items-center gap-3 p-4 bg-white shadow-sm border border-gray-100 rounded">
+                        <i data-lucide="wind" class="text-[#F28C28]"></i>
+                        <span class="font-semibold text-sm">AC Dining</span>
+                    </div>
+                    <div class="flex items-center gap-3 p-4 bg-white shadow-sm border border-gray-100 rounded">
+                        <i data-lucide="zap" class="text-[#F28C28]"></i>
+                        <span class="font-semibold text-sm">EV Charging</span>
+                    </div>
+                    <div class="flex items-center gap-3 p-4 bg-white shadow-sm border border-gray-100 rounded">
+                        <i data-lucide="parking-circle" class="text-[#F28C28]"></i>
+                        <span class="font-semibold text-sm">Ample Parking</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Detailed Menu Section -->
+    <section id="menu" class="py-24 px-6 md:px-12 bg-[#3D2B1F] text-white">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-12">
+                <span class="text-[#D4AF37] font-bold uppercase tracking-widest text-sm">Our Culinary Offerings</span>
+                <h2 class="text-4xl md:text-5xl font-serif text-white mt-2">Authentic Flavors, Honest Prices</h2>
+            </div>
+
+            <!-- Category Tabs -->
+            <div class="flex flex-wrap justify-center gap-4 mb-12" id="menu-tabs">
+                <!-- Tabs injected via JS -->
+            </div>
+
+            <!-- Menu Content -->
+            <div id="menu-items-container" class="bg-white/5 backdrop-blur-sm p-8 md:p-12 shadow-2xl border border-white/10 rounded-lg min-h-[400px]">
+                <!-- Items injected via JS -->
+            </div>
+
+            <div class="mt-12 text-center">
+                <p class="text-gray-400 italic mb-6">Experience the taste of tradition at competitive prices.</p>
+                <a href="tel:+919999999999" class="inline-flex items-center gap-2 bg-[#F28C28] text-white px-8 py-3 rounded-full font-bold hover:bg-white hover:text-[#3D2B1F] transition-all">
+                    <i data-lucide="utensils-crossings" class="w-5 h-5"></i> ORDER FOR TABLE
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Stop Section -->
+    <section id="features" class="py-24 px-6 md:px-12 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-4">
+                <div class="reveal-up">
+                    <span class="text-[#F28C28] font-bold uppercase tracking-widest text-sm">Experience</span>
+                    <h2 class="text-4xl md:text-5xl font-serif text-[#3D2B1F] mt-2">Why Travelers Stop at Neelkanth?</h2>
+                </div>
+                <div class="text-[#3D2B1F]/60 font-medium reveal-up">Sector 8, Sonipat, NH-44</div>
+            </div>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-0 border border-gray-100 shadow-xl reveal-up">
+                <div class="p-10 border border-gray-100 group hover:bg-[#3D2B1F] hover:text-white transition-all duration-500">
+                    <i data-lucide="car" class="w-10 h-10 mb-6 text-[#F28C28] group-hover:text-[#D4AF37]"></i>
+                    <h3 class="text-xl font-bold mb-3 uppercase tracking-tight">Large Parking</h3>
+                    <p class="opacity-70">Dedicated secure space for 100+ vehicles including buses.</p>
+                </div>
+                <div class="p-10 border border-gray-100 group hover:bg-[#3D2B1F] hover:text-white transition-all duration-500">
+                    <i data-lucide="battery-charging" class="w-10 h-10 mb-6 text-[#F28C28] group-hover:text-[#D4AF37]"></i>
+                    <h3 class="text-xl font-bold mb-3 uppercase tracking-tight">EV Charging</h3>
+                    <p class="opacity-70">Modern fast-charging points for electric vehicles of all brands.</p>
+                </div>
+                <div class="p-10 border border-gray-100 group hover:bg-[#3D2B1F] hover:text-white transition-all duration-500">
+                    <i data-lucide="sparkles" class="w-10 h-10 mb-6 text-[#F28C28] group-hover:text-[#D4AF37]"></i>
+                    <h3 class="text-xl font-bold mb-3 uppercase tracking-tight">Clean Washrooms</h3>
+                    <p class="opacity-70">Five-star hygiene standards maintained hourly for families.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="py-24 px-6 md:px-12 bg-[#FDFBF7]">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-serif text-[#3D2B1F]">Loved by Travelers</h2>
+                <div class="flex justify-center gap-1 mt-4 items-center">
+                    <div id="overall-stars" class="flex gap-1"></div>
+                    <span class="ml-2 font-bold text-[#3D2B1F]">3.8 / 5.0</span>
+                </div>
+            </div>
+
+            <div id="reviews-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Data-driven injection -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" class="py-24 bg-[#3D2B1F] overflow-hidden">
+        <div class="px-6 md:px-12 mb-12 text-center">
+            <h2 class="text-4xl font-serif text-white">Visual Feast</h2>
+            <p class="text-[#D4AF37] uppercase tracking-widest text-sm mt-2">A Glimpse of Neelkanth Ambience</p>
+        </div>
+        <div class="flex animate-marquee hover:pause whitespace-nowrap gap-6">
+            <img src="https://content.jdmagicbox.com/comp/sonepat/d8/9999px130.x130.181124173416.d5d8/catalogue/neelkanth-dhaba-sonepat-0v0rsrbr9f.jpg" class="h-[400px] w-auto rounded-lg shadow-2xl" alt="Exterior Frontage Real">
+            <img src="https://r2-bucket.flowith.net/f/f35f9262a1d71ac2/north_indian_veg_thali_cinematic_index_0%401344x768.jpeg" class="h-[400px] w-auto rounded-lg shadow-2xl" alt="Royal Thali">
+            <img src="https://r2-bucket.flowith.net/f/73c61a197f517a78/premium_punjabi_dining_hall_interior_index_2%404096x2286.jpeg" class="h-[400px] w-auto rounded-lg shadow-2xl" alt="Interior Seating">
+            <img src="https://r2-bucket.flowith.net/f/aa97944cff80b179/luxury_indian_cuisine_plating_index_1%404096x2286.jpeg" class="h-[400px] w-auto rounded-lg shadow-2xl" alt="Fine Plating">
+            <img src="https://r2-bucket.flowith.net/f/4ef4915993c79970/amritsari_chole_chana_masala_food_photography_index_2%401344x768.jpeg" class="h-[400px] w-auto rounded-lg shadow-2xl" alt="Amritsari Chole">
+        </div>
+    </section>
+
+    <!-- Visit Us Section -->
+    <section class="py-24 px-6 md:px-12 bg-white">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 rounded-2xl shadow-2xl overflow-hidden border border-gray-100">
+            <div class="p-12 space-y-8 bg-[#FDFBF7]">
+                <h2 class="text-4xl font-serif text-[#3D2B1F]">Visit Us Today</h2>
+                <div class="space-y-6">
+                    <div class="flex gap-4">
+                        <i data-lucide="map-pin" class="text-[#F28C28] flex-shrink-0"></i>
+                        <div>
+                            <p class="font-bold">Location</p>
+                            <p class="text-gray-600">Sector 8, Sonipat, Kumashpur, Haryana 131021</p>
+                            <p class="text-xs text-gray-400 mt-1 uppercase">Plus Code: X3VM+G5 Sonipat</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <i data-lucide="clock" class="text-[#F28C28] flex-shrink-0"></i>
+                        <div>
+                            <p class="font-bold">Opening Hours</p>
+                            <p class="text-gray-600">Saturday – Friday: 08:00 AM – 02:00 AM</p>
+                            <p class="text-xs text-[#F28C28] font-bold mt-1">OPEN DAILY</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <i data-lucide="smartphone" class="text-[#F28C28] flex-shrink-0"></i>
+                        <div>
+                            <p class="font-bold">Contact</p>
+                            <p class="text-gray-600">+91 99999 99999</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="pt-6">
+                    <a href="https://maps.app.goo.gl/mJcfAo9yVzPxjvg56" target="_blank" rel="noopener noreferrer" class="inline-block bg-[#3D2B1F] text-white px-10 py-4 font-bold rounded-sm hover:bg-[#F28C28] transition-all transform hover:scale-105">
+                        PLAN YOUR STOP TODAY
+                    </a>
+                </div>
+            </div>
+            <div class="h-[400px] md:h-auto min-h-[450px]">
+                <!-- Ensuring the iframe correctly points to the specific location -->
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3490.7188701987515!2d77.06721137553538!3d28.9856!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390da8013d3957eb%3A0x7d6c526a7e0f2f31!2sNeelkanth%20Dhaba!5e0!3m2!1sen!2sin!4v1710000000000!5m2!1sen!2sin" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#3D2B1F] text-white py-12 px-6 border-t border-white/5 pb-24 md:pb-12">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8 text-center md:text-left">
+            <div>
+                <span class="text-2xl font-serif font-bold text-[#F28C28]">NEELKANTH DHABA</span>
+                <p class="text-sm opacity-50 mt-2">© 2026 Neelkanth Dhaba Sonipat. Premium Highway Hospitality.</p>
+            </div>
+            <div class="flex gap-6">
+                <a href="#" class="p-3 bg-white/5 rounded-full hover:bg-[#F28C28] transition-colors"><i data-lucide="instagram"></i></a>
+                <a href="#" class="p-3 bg-white/5 rounded-full hover:bg-[#F28C28] transition-colors"><i data-lucide="facebook"></i></a>
+                <a href="#" class="p-3 bg-white/5 rounded-full hover:bg-[#F28C28] transition-colors"><i data-lucide="twitter"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Sticky CTA Bar -->
+    <div class="fixed bottom-0 left-0 right-0 bg-white/95 backdrop-blur-md md:hidden flex border-t border-gray-200 z-[60] shadow-[0_-4px_20px_rgba(0,0,0,0.1)]">
+        <a href="tel:+919999999999" class="flex-1 flex flex-col items-center justify-center py-4 text-[#3D2B1F] gap-1 border-r border-gray-100">
+            <i data-lucide="phone" class="w-5 h-5"></i>
+            <span class="text-[10px] font-bold uppercase tracking-wider">Call Now</span>
+        </a>
+        <a href="https://maps.app.goo.gl/mJcfAo9yVzPxjvg56" target="_blank" rel="noopener noreferrer" class="flex-1 flex flex-col items-center justify-center py-4 bg-[#F28C28] text-white gap-1">
+            <i data-lucide="navigation" class="w-5 h-5"></i>
+            <span class="text-[10px] font-bold uppercase tracking-wider">Directions</span>
+        </a>
+        <a href="https://wa.me/919999999999" target="_blank" rel="noopener noreferrer" class="flex-1 flex flex-col items-center justify-center py-4 text-[#25D366] gap-1 border-l border-gray-100">
+            <i data-lucide="message-circle" class="w-5 h-5"></i>
+            <span class="text-[10px] font-bold uppercase tracking-wider">WhatsApp</span>
+        </a>
+    </div>
+
+    <script type="module" src="scripts.js"></script>
+</body>
+</html>
